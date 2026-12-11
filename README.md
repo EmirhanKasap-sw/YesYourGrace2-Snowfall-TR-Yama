@@ -26,7 +26,7 @@
 * **Yamayı Kaldırma:** Epic Games veya Steam üzerinden **"Dosyaları Doğrula"** seçeneğini çalıştırmanız yeterlidir.
 
 ## İndirme & Güvenlik
-* **İndirme Linki:** [Releases Sayfası](https://github.com/EmirhanKasap-sw/REPO-ADIN/releases)
+* **İndirme Linki:** [Releases Sayfası](https://github.com/EmirhanKasap-sw/YesYourGrace2-Snowfall-TR-Yama/releases/tag/tr-yama)
 * **VirusTotal Raporu:** [Tarama Sonucu](https://www.virustotal.com/gui/file/83f8859839c11d9654dbfe2287edc0d71a98f0d112f59855653606adbd2985d1?nocache=1)
 
 ## Geri Bildirim
