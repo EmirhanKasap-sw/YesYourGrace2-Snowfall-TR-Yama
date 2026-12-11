@@ -28,6 +28,7 @@
 ## İndirme & Güvenlik
 * **İndirme Linki:** [Releases Sayfası](https://github.com/EmirhanKasap-sw/YesYourGrace2-Snowfall-TR-Yama/releases/tag/tr-yama)
 * **VirusTotal Raporu:** [Tarama Sonucu](https://www.virustotal.com/gui/file/83f8859839c11d9654dbfe2287edc0d71a98f0d112f59855653606adbd2985d1?nocache=1)
+*  **Drive:** [Link](https://drive.google.com/drive/folders/18ubS3Ry-oZ060HXIyYegFQA69vxjMmk7?usp=sharing)
 
 ## Geri Bildirim
 Oyun içinde gözden kaçmış bir yazım hatası, taşan bir metin veya uyumsuzluk fark ederseniz **Issues** sekmesinden ekran görüntüsüyle birlikte bildirebilirsiniz. İyi oyunlar!
